@@ -272,16 +272,17 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
     box-shadow: var(--shadow);
   }
 
-  .monogram-letter {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 4.5rem;
-    font-weight: 300;
-    color: var(--gold);
-    line-height: 1;
-    font-style: italic;
+  .monogram-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 42%;
   }
 
   /* Scroll hint */
@@ -861,7 +862,7 @@
       <div class="monogram-ring"><div class="monogram-dot"></div></div>
       <div class="monogram-ring"><div class="monogram-dot"></div></div>
       <div class="monogram-ring"><div class="monogram-dot"></div></div>
-      <div class="monogram-center"><span class="monogram-letter">V</span></div>
+      <div class="monogram-center"><img class="monogram-photo" src="vishal-profile.png" alt="Vishal Patel" /></div>
     </div>
   </div>
 
@@ -925,7 +926,7 @@
 
     <div class="skills-grid" style="margin-top: 4rem;">
       <div class="skill-category reveal">
-        <span class="skill-cat-icon">⚙️</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Programming Languages</div>
         <div class="skill-tags">
           <span class="skill-tag">C</span>
@@ -935,7 +936,7 @@
         </div>
       </div>
       <div class="skill-category reveal reveal-delay-1">
-        <span class="skill-cat-icon">🌐</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Web Technologies</div>
         <div class="skill-tags">
           <span class="skill-tag">HTML</span>
@@ -945,7 +946,7 @@
         </div>
       </div>
       <div class="skill-category reveal reveal-delay-2">
-        <span class="skill-cat-icon">🧩</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Backend &amp; Frameworks</div>
         <div class="skill-tags">
           <span class="skill-tag">Node.js</span>
@@ -955,7 +956,7 @@
         </div>
       </div>
       <div class="skill-category reveal">
-        <span class="skill-cat-icon">🗄️</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Databases</div>
         <div class="skill-tags">
           <span class="skill-tag">MySQL</span>
@@ -964,7 +965,7 @@
         </div>
       </div>
       <div class="skill-category reveal reveal-delay-1">
-        <span class="skill-cat-icon">☁️</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Cloud &amp; AI</div>
         <div class="skill-tags">
           <span class="skill-tag">AWS (basics)</span>
@@ -975,7 +976,7 @@
         </div>
       </div>
       <div class="skill-category reveal reveal-delay-2">
-        <span class="skill-cat-icon">🛠</span>
+        <span class="skill-cat-icon"></span>
         <div class="skill-cat-name">Tools</div>
         <div class="skill-tags">
           <span class="skill-tag">Git</span>
@@ -997,7 +998,7 @@
 
       <div class="project-card featured reveal">
         <div class="project-year">2026</div>
-        <span class="project-icon">🏥</span>
+        <span class="project-icon"></span>
         <div class="project-name">SwasthyaSetu</div>
         <div class="project-desc">
           A real-time management platform for Indian Primary and Community Health Centres (PHCs/CHCs), with AI-driven resource intelligence to help centres plan and allocate what they have.
@@ -1011,7 +1012,7 @@
 
       <div class="project-card featured reveal reveal-delay-1">
         <div class="project-year">2026</div>
-        <span class="project-icon">🎙️</span>
+        <span class="project-icon"></span>
         <div class="project-name">Voice-Based AI Career &amp; Skill Recommendation Platform</div>
         <div class="project-desc">
           A voice-first web app that talks with beneficiaries in their own language, builds a profile, and recommends job roles, NSQF levels, skill gaps and training pathways.
@@ -1026,7 +1027,7 @@
 
       <div class="project-card reveal">
         <div class="project-year">2026</div>
-        <span class="project-icon">📄</span>
+        <span class="project-icon"></span>
         <div class="project-name">AI Resume Analyzer</div>
         <div class="project-desc">
           A web-based AI application built with Flask that helps users analyze and evaluate their resumes.
@@ -1045,7 +1046,7 @@
 
       <div class="project-card reveal reveal-delay-1">
         <div class="project-year">2026</div>
-        <span class="project-icon">✈️</span>
+        <span class="project-icon"></span>
         <div class="project-name">Travel AI Chatbot</div>
         <div class="project-desc">
           A full-stack AI travel planner focused on immersive, cinematic travel experiences, with an Express backend and JSON-based local persistence.
@@ -1066,7 +1067,7 @@
 
       <div class="project-card reveal reveal-delay-2">
         <div class="project-year">2026</div>
-        <span class="project-icon">🖥️</span>
+        <span class="project-icon"></span>
         <div class="project-name">Personal Portfolio Website</div>
         <div class="project-desc">
           This single-page portfolio, which also showcases earlier builds like the AI Recipe Generator and IQ Checker.
@@ -1090,23 +1091,24 @@
 
     <div class="cert-grid">
       <div class="cert-card reveal">
-        <span class="cert-badge">📘</span>
+        <span class="cert-badge"></span>
         <div class="cert-name">HTML5 – The Language</div>
         <div class="cert-issuer">Infosys Springboard</div>
         <div class="cert-date">December 5, 2026</div>
       </div>
 
       <div class="cert-card reveal reveal-delay-1">
-        <span class="cert-badge">📙</span>
+        <span class="cert-badge"></span>
         <div class="cert-name">JavaScript</div>
         <div class="cert-issuer">Infosys Springboard</div>
         <div class="cert-date">December 6, 2026</div>
       </div>
 
       <div class="cert-card reveal reveal-delay-2">
-        <span class="cert-badge">🎨</span>
+        <span class="cert-badge"></span>
         <div class="cert-name">Learning CSS</div>
         <div class="cert-issuer">Infosys Springboard</div>
+        <div class="cert-date">December 6, 2026</div>
       </div>
     </div>
   </div>
@@ -1124,7 +1126,7 @@
         <div class="profile-desc">Regular DSA practice in Java and C++.</div>
         <div class="profile-handle">leetcode.com/u/Vishal_Patel45</div>
       </a>
-      <a class="profile-row reveal reveal-delay-1" href="https://github.com/vishalpatelspidermangit" target="_blank" rel="noopener">
+      <a class="profile-row reveal reveal-delay-1" href="https://github.com/grvishalpatel" target="_blank" rel="noopener">
         <div class="profile-name">GitHub</div>
         <div class="profile-desc">Personal projects and source code.</div>
         <div class="profile-handle">github.com/vishalpatelspidermangit</div>
