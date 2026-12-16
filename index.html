@@ -771,6 +771,46 @@
     .reveal { opacity: 1; transform: none; }
   }
 
+
+  /* Hero photo beside name */
+  .hero-namerow { display: flex; align-items: center; gap: 2rem; margin-bottom: 0.4rem; }
+  .hero-namerow .hero-name { margin-bottom: 0; }
+  .hero-photo {
+    width: 128px; height: 128px; flex-shrink: 0; border-radius: 50%;
+    object-fit: cover; object-position: center 20%;
+    border: 1px solid var(--gold); padding: 5px; background: var(--warm-white);
+    box-shadow: var(--shadow); animation: fadeUp 0.8s 0.15s ease both;
+  }
+
+  /* Certificates */
+  #certificates { padding: 8rem 0; }
+  .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem; }
+  .cert-card {
+    background: var(--card-bg); border: 1px solid var(--rule); padding: 2.2rem 1.8rem;
+    position: relative; overflow: hidden; display: flex; flex-direction: column;
+    transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+  }
+  .cert-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); border-color: var(--gold-light); }
+  .cert-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.4s ease;
+  }
+  .cert-card:hover::before { transform: scaleX(1); }
+  .cert-badge { font-size: 1.8rem; margin-bottom: 1.1rem; display: block; }
+  .cert-name { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 400; line-height: 1.2; margin-bottom: 0.6rem; color: var(--ink); }
+  .cert-issuer { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.4rem; }
+  .cert-date { margin-top: auto; font-family: 'DM Mono', monospace; font-size: 0.7rem; letter-spacing: 0.06em; color: var(--gold); }
+
+  @media (max-width: 960px) {
+    #certificates { padding: 5rem 0; }
+    .cert-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .hero-namerow { gap: 1.2rem; }
+    .hero-photo { width: 92px; height: 92px; }
+  }
+
 </style>
 </head>
 <body>
@@ -784,7 +824,8 @@
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact"></a></li>
     <li><a href="Vishal_Patel_Resume.docx" download="Vishal_Patel_Resume.docx" class="nav-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg> Resume</a></li>
   </ul>
 </nav>
@@ -792,10 +833,12 @@
 <section id="hero">
   <div class="hero-left">
     <p class="hero-tag">B.Tech CSE · Open to internships</p>
-    <h1 class="hero-name">
-      Vishal<br>
-      <em>Patel</em>
-    </h1>
+    <div class="hero-namerow">
+      <h1 class="hero-name">
+        Vishal<br>
+        <em>Patel</em>
+      </h1>
+    </div>
     <p class="hero-role">
       C++ <span>·</span> Java <span>·</span> Full-Stack Web
     </p>
@@ -1035,6 +1078,36 @@
         </div>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="container">
+    <div class="section-label reveal">Learning</div>
+    <h2 class="section-title reveal">Licences &amp; <em>Certificates</em></h2>
+    <p class="section-sub reveal reveal-delay-1">Web fundamentals courses completed on Infosys Springboard.</p>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <span class="cert-badge">📘</span>
+        <div class="cert-name">HTML5 – The Language</div>
+        <div class="cert-issuer">Infosys Springboard</div>
+        <div class="cert-date">December 5, 2026</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <span class="cert-badge">📙</span>
+        <div class="cert-name">JavaScript</div>
+        <div class="cert-issuer">Infosys Springboard</div>
+        <div class="cert-date">December 6, 2026</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <span class="cert-badge">🎨</span>
+        <div class="cert-name">Learning CSS</div>
+        <div class="cert-issuer">Infosys Springboard</div>
+      </div>
     </div>
   </div>
 </section>
